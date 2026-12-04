@@ -1,4 +1,5 @@
 # ModelFit
+<img width="2536" height="1210" alt="image" src="https://github.com/user-attachments/assets/cb46ab2c-0425-40db-8d04-c5c216330529" />
 
 프롬프트를 분석해 현재 작업과 사용자 선호도에 가장 적합한 AI 모델을 추천하는 웹 서비스입니다.
 
